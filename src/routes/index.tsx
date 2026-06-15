@@ -318,6 +318,20 @@ function Home() {
             <span className="text-[10px] tracking-luxe uppercase text-foreground/30">
               © 2026 NKART Discovery Lab
             </span>
+            <div className="flex flex-col md:flex-row items-center gap-2 md:gap-6">
+              <span className="text-[10px] tracking-luxe uppercase text-foreground/30">
+                Published by Netheash Kumar S
+              </span>
+              <span className="text-[10px] tracking-luxe uppercase text-foreground/30">
+                Phone: 9025606027
+              </span>
+              <a
+                href="mailto:nitheshn464@gmail.com"
+                className="text-[10px] tracking-luxe uppercase text-foreground/30 hover:text-gold transition-colors"
+              >
+                nitheshn464@gmail.com
+              </a>
+            </div>
             <span className="text-[10px] tracking-luxe uppercase text-foreground/30">
               Curated · Ad-Free · Always Premium
             </span>
